@@ -1,5 +1,5 @@
 # Chat em Tempo Real com Spring Boot e WebSocket
-Este projeto é uma implementação de um chat em tempo real utilizando Spring Boot, que permite a troca de mensagens instantâneas entre clientes através de uma conexão persistente.
+Este projeto é uma implementação de um chat em tempo real utilizando Spring Boot, que permite a troca de mensagens instantâneas entre clientes através de uma conexão persistente (WebSocket).
 
 ## 🚀 Tecnologias Utilizadas
 - Java 17+
